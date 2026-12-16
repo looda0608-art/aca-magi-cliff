@@ -105,7 +105,10 @@
       if (r.escape.possible) {
         sub = 'You are ' + fmt(need - r.sim.reduction) + ' short. Add ' + fmt(need - r.sim.reduction) +
           ' more pre-tax to your 401(k)/HSA (room left: ' + fmt(r.room.room401k - r.sim.use401k) + ' + ' + fmt(r.room.roomHsa - r.sim.useHsa) +
-          ') to get under ' + fmt(r.cfg.cliff) + ' and restore up to ' + fmt(r.escape.ptcAtCliff) + '/yr.';
+          ') to get under ' + fmt(r.cfg.cliff) + ' and ' +
+          (r.escape.ptcAtCliff > 0
+            ? 'restore up to ' + fmt(r.escape.ptcAtCliff) + '/yr.'
+            : 'reach the cliff — note that even at the line your expected contribution (' + fmt(r.cfg.cliff * (E.applicablePct(inp.year, 4) || 0)) + ') exceeds the benchmark premium (' + fmt(inp.benchmark) + '), so the credit would still be $0. Check your benchmark premium.');
       } else {
         sub = 'Even maxing out pre-tax room (' + fmt(r.room.totalRoom) + ') leaves you ' + fmt(r.escape.shortfall) +
           ' over the ' + fmt(r.cfg.cliff) + ' cliff. You need another ' + fmt(r.escape.shortfall) + ' of above-the-line reductions, or more income to a pre-tax account.';
@@ -169,6 +172,7 @@
           '<div><span class="esc-k">HSA contribution</span><span class="esc-v">' + fmt(r.escape.allocHsa) + ' <small>of ' + fmt(r.room.roomHsa) + ' room</small></span></div>' +
           '<div><span class="esc-k">Credit restored / yr</span><span class="esc-v good">+' + fmt(r.escape.ptcAfter) + '</span></div>' +
           '</div>' +
+          (r.escape.ptcAfter > 0 ? '' : '<div class="esc-note">At 400% FPL your expected contribution already exceeds the benchmark premium you entered, so the credit would stay $0 — check the benchmark premium for your household.</div>') +
           '<div class="esc-actions"><button id="escapeBtn" class="btn small primary" type="button">Apply escape plan</button>' +
           '<button id="maxBtn" class="btn small" type="button">Max out pre-tax room (' + fmt(r.room.totalRoom) + ')</button>' +
           '<span class="dim small">Pre-tax 401(k)/HSA dollars lower AGI dollar-for-dollar. At exactly 400% FPL you still qualify.</span></div>';
