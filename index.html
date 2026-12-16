@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ACA MAGI Calculator &amp; 400% FPL Subsidy Cliff Checker (2026–2027) — 401(k) / HSA Escape Plan</title>
-<meta name="description" content="Free 2026–2027 ACA MAGI calculator: compute ACA MAGI (AGI + tax-exempt interest + nontaxable Social Security + foreign exclusion), see your % of the Federal Poverty Level, check the returned 400% FPL premium-tax-credit cliff, and find how much extra 401(k) or HSA pre-tax contribution brings you back under it. No sign-up.">
+<title>ACA 400% FPL Cliff Calculator 2026: How Much 401(k)/HSA to Stay Under? (2026–2027)</title>
+<meta name="description" content="Over 400% FPL, do you repay all the premium tax credit in 2026? Free 2026–2027 ACA MAGI calculator: compute ACA MAGI (AGI + tax-exempt interest + nontaxable Social Security + foreign exclusion), see your % of the Federal Poverty Level, check the 400% FPL premium-tax-credit cliff, and find how much extra 401(k) or HSA pre-tax contribution brings you back under it.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://loodatools.com/aca-magi-cliff/">
 <meta name="theme-color" content="#070d17">
 <meta name="author" content="ACA MAGI Cliff Checker">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ACA MAGI &amp; 400% FPL Subsidy Cliff Checker">
-<meta property="og:title" content="ACA MAGI Calculator &amp; 400% FPL Subsidy Cliff Checker (2026–2027)">
+<meta property="og:title" content="ACA 400% FPL Cliff Calculator 2026: How Much 401(k)/HSA to Stay Under?">
 <meta property="og:description" content="The 400% FPL subsidy cliff is back for 2026 and 2027. Enter your AGI, household and state — see ACA MAGI, % of FPL, the credit at stake, and how much extra 401(k)/HSA pre-tax contribution gets you back under the cliff.">
 <meta property="og:url" content="https://loodatools.com/aca-magi-cliff/">
 <meta property="og:locale" content="en_US">
@@ -42,7 +42,11 @@
       "isAccessibleForFree": true,
       "datePublished": "2026-12-16",
       "dateModified": "2026-12-16",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
       "featureList": [
         "ACA MAGI = AGI + tax-exempt interest + nontaxable Social Security + foreign earned income/housing exclusion",
         "2025 HHS poverty guidelines for 2026 coverage and 2026 HHS guidelines for 2027 coverage (48 states, Alaska, Hawaii)",
@@ -55,8 +59,18 @@
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Web tools", "item": "https://loodatools.com/" },
-        { "@type": "ListItem", "position": 2, "name": "ACA MAGI & 400% FPL Cliff Checker", "item": "https://loodatools.com/aca-magi-cliff/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Web tools",
+          "item": "https://loodatools.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ACA MAGI & 400% FPL Cliff Checker",
+          "item": "https://loodatools.com/aca-magi-cliff/"
+        }
       ]
     },
     {
@@ -65,42 +79,74 @@
         {
           "@type": "Question",
           "name": "Is there still a 400% FPL ACA subsidy cliff in 2026 and 2027?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The American Rescue Plan and Inflation Reduction Act enhancements that removed the cliff expired on December 31, 2025, and the One Big Beautiful Bill Act did not extend them. For 2026 and 2027 coverage, a household with ACA MAGI above 400% of the Federal Poverty Level gets no premium tax credit at all. For 2027 coverage, 400% FPL is $63,840 for one person and $132,000 for a family of four in the 48 contiguous states and DC (2026 HHS guidelines)." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The ARPA/IRA enhanced subsidies that removed the cliff expired on December 31, 2025, and the One Big Beautiful Bill Act did not extend them. For 2026 and 2027 coverage, a household with ACA MAGI above 400% of the Federal Poverty Level gets no premium tax credit at all. For 2027 coverage the cliff is $63,840 for one person and $132,000 for a family of four in the 48 contiguous states and DC (2026 HHS guidelines); 2026 coverage used the 2025 guidelines ($62,600 / $128,600)."
+          }
         },
         {
           "@type": "Question",
           "name": "What income is included in ACA MAGI?",
-          "acceptedAnswer": { "@type": "Answer", "text": "For the premium tax credit, modified adjusted gross income is the AGI on your federal return (Form 1040 line 11a) plus tax-exempt interest (line 2a), the nontaxable part of Social Security benefits (line 6a minus line 6b, including tier 1 railroad retirement), and the foreign earned income exclusion and housing exclusion/deduction from Form 2555 lines 45 and 50. That is Form 8962 line 2a." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Form 8962 line 2a: AGI (Form 1040 line 11a) plus tax-exempt interest (line 2a), the nontaxable part of Social Security (line 6a minus 6b, including tier 1 railroad retirement benefits), and the foreign earned income exclusion and housing exclusion/deduction from Form 2555 lines 45 and 50. SSI is not included."
+          }
         },
         {
           "@type": "Question",
           "name": "Which Federal Poverty Level does my coverage year use?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Under 26 CFR 1.36B-1(h), eligibility for a coverage year uses the poverty guidelines most recently published on the first day of open enrollment. So 2026 coverage uses the 2025 HHS guidelines ($15,650 for one person; 400% = $62,600) and 2027 coverage uses the 2026 guidelines ($15,960 for one person; 400% = $63,840) in the 48 contiguous states and DC. Alaska and Hawaii have higher tables." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Under 26 CFR 1.36B-1(h), premium tax credit eligibility for a coverage year uses the poverty guidelines most recently published on the first day of the annual open enrollment period. 2026 coverage uses the 2025 guidelines; 2027 coverage uses the 2026 guidelines. Alaska and Hawaii have separate (higher) tables."
+          }
         },
         {
           "@type": "Question",
           "name": "How much extra 401(k) or HSA contribution do I need to get under the cliff?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Pre-tax 401(k)/403(b)/457(b) deferrals and HSA contributions lower AGI dollar-for-dollar (and do not add to ACA MAGI add-backs), so you need to reduce ACA MAGI by the amount by which it exceeds 400% FPL. At exactly 400% FPL you still qualify. For 2027 the 401(k) elective deferral limit is $25,500 ($34,000 is 50+, $37,250 is 60–63) and the HSA limit is $4,500 self-only or $9,000 family (plus $1,000 at 55+)." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pre-tax 401(k)/403(b)/457(b) deferrals and HSA contributions lower AGI dollar-for-dollar and are not added back to ACA MAGI, so you need to reduce ACA MAGI by the amount by which it exceeds 400% FPL — exactly 400% still qualifies. For 2027 the 401(k) deferral limit is $25,500 ($34,000 if 50+, $37,250 if 60–63); the HSA limit is $4,500 self-only or $9,000 family, plus $1,000 at age 55+."
+          }
         },
         {
           "@type": "Question",
           "name": "What happens if I get an advance premium tax credit and my income ends up over 400% FPL?",
-          "acceptedAnswer": { "@type": "Answer", "text": "The entire premium tax credit is disallowed, not phased out. You must repay all advance credit paid for the year on your Form 8962. Starting with tax year 2026, OBBBA repealed the §36B(f)(2)(B) repayment caps, so there is no cap on how much excess advance credit you repay." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The whole premium tax credit is disallowed and you repay all advance credit paid during the year on Form 8962. Starting with tax year 2026, OBBBA repealed the §36B(f)(2)(B) repayment caps, so there is no cap limiting what you repay."
+          }
         },
         {
           "@type": "Question",
           "name": "What is the applicable percentage for 2026 and 2027?",
-          "acceptedAnswer": { "@type": "Answer", "text": "For 2026 the §36B applicable percentage table runs from 2.10% below 133% FPL to 9.96% from 300% to 400% FPL (Rev. Proc. 2025-25). For 2027 it runs from 2.15% to 10.22% (Rev. Proc. 2026-26). In the 300–400% band the percentage is flat at the top rate, so each extra $1,000 of MAGI cuts the credit by $99.60 (2026) or $102.20 (2027)." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2026: 2.10% below 133% FPL, 3.14%–4.19% (133–150%), 4.19%–6.60% (150–200%), 6.60%–8.44% (200–250%), 8.44%–9.96% (250–300%), flat 9.96% (300–400%) — Rev. Proc. 2025-25. 2027: 2.15%, 3.23%–4.30%, 4.30%–6.78%, 6.78%–8.66%, 8.66%–10.22%, flat 10.22% (300–400%) — Rev. Proc. 2026-26."
+          }
         },
         {
           "@type": "Question",
           "name": "Does dropping below 138% FPL help?",
-          "acceptedAnswer": { "@type": "Answer", "text": "No — in states that expanded Medicaid, adults below 138% FPL are eligible for Medicaid and cannot receive premium tax credits. Below 100% FPL there is no premium tax credit (with narrow exceptions that OBBBA §71302 removed for 2026). Do not contribute so much that your ACA MAGI falls below the floor." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. In Medicaid-expansion states, adults below 138% FPL are eligible for Medicaid and cannot receive premium tax credits. Below 100% FPL there is generally no premium tax credit. Don't defer so much that ACA MAGI falls below the floor — the calculator flags a simulated MAGI under 138% FPL."
+          }
         },
         {
           "@type": "Question",
           "name": "How much does a benchmark Silver plan cost in 2026?",
-          "acceptedAnswer": { "@type": "Answer", "text": "KFF's 2026 national average benchmark (second-lowest-cost Silver) premium for a 40-year-old is $625 a month, or about $7,500 a year, before tax credits. Families pay more per person, and 50- and 60-year-olds pay more because of age rating. Enter your Marketplace quote in the benchmark premium field for an accurate credit estimate." }
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "KFF's 2026 national average benchmark (second-lowest-cost Silver) premium for a 40-year-old is $625 a month (about $7,500 a year) before tax credits; 2027 prices rose about 10% in the typical county. Older adults pay substantially more, and families pay per person — enter your own Marketplace quote for an accurate estimate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I repay all APTC if I go $1 over 400% FPL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The entire premium tax credit is disallowed, not phased out, so you must repay all advance credit paid during the year on Form 8962. Starting with tax year 2026, OBBBA repealed the §36B(f)(2)(B) repayment caps, so there is no cap limiting what you repay."
+          }
         }
       ]
     }
@@ -383,7 +429,10 @@
       <summary>How much does a benchmark Silver plan cost in 2026?</summary>
       <p>KFF's 2026 national average benchmark (second-lowest-cost Silver) premium for a 40-year-old is $625 a month (about $7,500 a year) before tax credits; 2027 prices rose about 10% in the typical county. Older adults pay substantially more, and families pay per person — enter your own Marketplace quote for an accurate estimate.</p>
     </details>
-  </section>
+  <details><summary>Do I repay all APTC if I go $1 over 400% FPL?</summary>
+    <p>Yes. The entire premium tax credit is disallowed, not phased out, so you must repay all advance credit paid during the year on Form 8962. Starting with tax year 2026, OBBBA repealed the §36B(f)(2)(B) repayment caps, so there is no cap limiting what you repay.</p>
+  </details>
+</section>
 
   <section id="sources" class="sources card">
     <h2>Sources</h2>
