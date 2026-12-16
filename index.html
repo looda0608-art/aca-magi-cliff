@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ACA MAGI Calculator &amp; 400% FPL Subsidy Cliff Checker (2026–2027) — 401(k) / HSA Escape Plan</title>
+<meta name="description" content="Free 2026–2027 ACA MAGI calculator: compute ACA MAGI (AGI + tax-exempt interest + nontaxable Social Security + foreign exclusion), see your % of the Federal Poverty Level, check the returned 400% FPL premium-tax-credit cliff, and find how much extra 401(k) or HSA pre-tax contribution brings you back under it. No sign-up.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://looda0608-art.github.io/aca-magi-cliff/">
+<meta name="theme-color" content="#070d17">
+<meta name="author" content="ACA MAGI Cliff Checker">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ACA MAGI &amp; 400% FPL Subsidy Cliff Checker">
+<meta property="og:title" content="ACA MAGI Calculator &amp; 400% FPL Subsidy Cliff Checker (2026–2027)">
+<meta property="og:description" content="The 400% FPL subsidy cliff is back for 2026 and 2027. Enter your AGI, household and state — see ACA MAGI, % of FPL, the credit at stake, and how much extra 401(k)/HSA pre-tax contribution gets you back under the cliff.">
+<meta property="og:url" content="https://looda0608-art.github.io/aca-magi-cliff/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://looda0608-art.github.io/aca-magi-cliff/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="ACA MAGI Calculator and 400% FPL premium tax credit cliff checker with 401(k) and HSA escape plan">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://looda0608-art.github.io/aca-magi-cliff/og.png">
+<meta name="twitter:title" content="ACA MAGI Calculator &amp; 400% FPL Cliff Checker (2026–2027)">
+<meta name="twitter:description" content="See your ACA MAGI, % of FPL, whether you are over the 400% subsidy cliff, and the 401(k)/HSA contribution that brings the premium tax credit back.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23070d17'/%3E%3Cpath d='M6 21 L12 14 L17 18 L26 8' stroke='%2360a5fa' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=20261216191217">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "@id": "https://looda0608-art.github.io/aca-magi-cliff/#app",
+      "name": "ACA MAGI Calculator & 400% FPL Subsidy Cliff Checker (2026–2027)",
+      "url": "https://looda0608-art.github.io/aca-magi-cliff/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "description": "Calculates ACA MAGI (AGI + tax-exempt interest + nontaxable Social Security + foreign earned income and housing exclusion), the household's percentage of the Federal Poverty Level, whether the 400% FPL premium tax credit cliff applies for 2026 or 2027 coverage, the premium tax credit at stake, and how much extra pre-tax 401(k)/403(b)/457(b) deferral or HSA contribution brings ACA MAGI back under the cliff.",
+      "isAccessibleForFree": true,
+      "datePublished": "2026-12-16",
+      "dateModified": "2026-12-16",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "featureList": [
+        "ACA MAGI = AGI + tax-exempt interest + nontaxable Social Security + foreign earned income/housing exclusion",
+        "2025 HHS poverty guidelines for 2026 coverage and 2026 HHS guidelines for 2027 coverage (48 states, Alaska, Hawaii)",
+        "400% FPL premium tax credit cliff check (the cliff returned in 2026)",
+        "Applicable percentage table 2026 (2.10%–9.96%) and 2027 (2.15%–10.22%)",
+        "401(k)/403(b)/457(b) and HSA limit check with catch-up contributions",
+        "Escape plan: minimum pre-tax contribution to reach the 400% FPL line, credit restored, shareable link, PNG card"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Web tools", "item": "https://looda0608-art.github.io/" },
+        { "@type": "ListItem", "position": 2, "name": "ACA MAGI & 400% FPL Cliff Checker", "item": "https://looda0608-art.github.io/aca-magi-cliff/" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is there still a 400% FPL ACA subsidy cliff in 2026 and 2027?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The American Rescue Plan and Inflation Reduction Act enhancements that removed the cliff expired on December 31, 2025, and the One Big Beautiful Bill Act did not extend them. For 2026 and 2027 coverage, a household with ACA MAGI above 400% of the Federal Poverty Level gets no premium tax credit at all. For 2027 coverage, 400% FPL is $63,840 for one person and $132,000 for a family of four in the 48 contiguous states and DC (2026 HHS guidelines)." }
+        },
+        {
+          "@type": "Question",
+          "name": "What income is included in ACA MAGI?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For the premium tax credit, modified adjusted gross income is the AGI on your federal return (Form 1040 line 11a) plus tax-exempt interest (line 2a), the nontaxable part of Social Security benefits (line 6a minus line 6b, including tier 1 railroad retirement), and the foreign earned income exclusion and housing exclusion/deduction from Form 2555 lines 45 and 50. That is Form 8962 line 2a." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Federal Poverty Level does my coverage year use?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Under 26 CFR 1.36B-1(h), eligibility for a coverage year uses the poverty guidelines most recently published on the first day of open enrollment. So 2026 coverage uses the 2025 HHS guidelines ($15,650 for one person; 400% = $62,600) and 2027 coverage uses the 2026 guidelines ($15,960 for one person; 400% = $63,840) in the 48 contiguous states and DC. Alaska and Hawaii have higher tables." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much extra 401(k) or HSA contribution do I need to get under the cliff?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Pre-tax 401(k)/403(b)/457(b) deferrals and HSA contributions lower AGI dollar-for-dollar (and do not add to ACA MAGI add-backs), so you need to reduce ACA MAGI by the amount by which it exceeds 400% FPL. At exactly 400% FPL you still qualify. For 2027 the 401(k) elective deferral limit is $25,500 ($34,000 is 50+, $37,250 is 60–63) and the HSA limit is $4,500 self-only or $9,000 family (plus $1,000 at 55+)." }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I get an advance premium tax credit and my income ends up over 400% FPL?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The entire premium tax credit is disallowed, not phased out. You must repay all advance credit paid for the year on your Form 8962. Starting with tax year 2026, OBBBA repealed the §36B(f)(2)(B) repayment caps, so there is no cap on how much excess advance credit you repay." }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the applicable percentage for 2026 and 2027?",
+          "acceptedAnswer": { "@type": "Answer", "text": "For 2026 the §36B applicable percentage table runs from 2.10% below 133% FPL to 9.96% from 300% to 400% FPL (Rev. Proc. 2025-25). For 2027 it runs from 2.15% to 10.22% (Rev. Proc. 2026-26). In the 300–400% band the percentage is flat at the top rate, so each extra $1,000 of MAGI cuts the credit by $99.60 (2026) or $102.20 (2027)." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does dropping below 138% FPL help?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No — in states that expanded Medicaid, adults below 138% FPL are eligible for Medicaid and cannot receive premium tax credits. Below 100% FPL there is no premium tax credit (with narrow exceptions that OBBBA §71302 removed for 2026). Do not contribute so much that your ACA MAGI falls below the floor." }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a benchmark Silver plan cost in 2026?",
+          "acceptedAnswer": { "@type": "Answer", "text": "KFF's 2026 national average benchmark (second-lowest-cost Silver) premium for a 40-year-old is $625 a month, or about $7,500 a year, before tax credits. Families pay more per person, and 50- and 60-year-olds pay more because of age rating. Enter your Marketplace quote in the benchmark premium field for an accurate credit estimate." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T49T0RE5WC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T49T0RE5WC');
+</script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top">📉 ACA MAGI Cliff Checker</a>
+    <nav>
+      <a href="#calculator">Calculator</a>
+      <a href="#rules">2026–2027 rules</a>
+      <a href="#how">Assumptions</a>
+      <a href="#faq">FAQ</a>
+      <a href="#sources">Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <section class="hero">
+    <p class="eyebrow">ACA §36B · 400% FPL cliff · 401(k) / HSA escape plan · 2026–2027</p>
+    <h1>The ACA <span class="hl">subsidy cliff</span> is back. Are you about to fall off it?</h1>
+    <p class="lede">Enter your AGI, household and state. The calculator builds your <strong>ACA MAGI</strong> (AGI plus the add-backs the IRS uses), shows your <strong>% of the Federal Poverty Level</strong>, whether you are over the returned <strong>400% FPL cliff</strong>, the premium tax credit at stake, and exactly how much extra <strong>401(k) or HSA</strong> pre-tax contribution brings you back under the line.</p>
+    <div class="hero-meta">
+      <span>✓ 400% cliff: $63,840 single · $132,000 family of 4 (2027 coverage)</span>
+      <span>✓ MAGI = AGI + tax-exempt interest + nontaxable SS + foreign exclusion</span>
+      <span>✓ 401(k) 2026 $24,500 / 2027 $25,500 · HSA $4,500 / $9,000 (2027)</span>
+      <span>✓ No sign-up · nothing leaves your browser</span>
+    </div>
+  </section>
+
+  <section id="calculator" class="calc" aria-labelledby="calcTitle">
+    <h2 id="calcTitle">Your numbers</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3>Household &amp; coverage</h3>
+        <div class="row2">
+          <div class="field">
+            <label for="year">Coverage year</label>
+            <select id="year">
+              <option value="2027">2027 coverage — 2026 FPL · 2027 rules</option>
+              <option value="2026">2026 coverage — 2025 FPL · 2026 rules</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="size">Household size</label>
+            <input id="size" type="number" min="1" max="20" step="1" value="1" inputmode="numeric">
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="region">Where you live</label>
+            <select id="region">
+              <option value="48">48 contiguous states + DC</option>
+              <option value="AK">Alaska</option>
+              <option value="HI">Hawaii</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ageBand">Your age band <span class="dim">(401(k) limit)</span></label>
+            <select id="ageBand">
+              <option value="under50">Under 50</option>
+              <option value="50-59">Age 50–59 (+$8,500 in 2027)</option>
+              <option value="60-63">Age 60–63 (super catch-up)</option>
+              <option value="64plus">Age 64+</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="hsaCoverage">HSA-eligible HDHP coverage</label>
+          <select id="hsaCoverage">
+            <option value="self">Self-only HSA</option>
+            <option value="family">Family HSA</option>
+            <option value="none">No HSA (not on an HDHP)</option>
+          </select>
+        </div>
+        <div class="field checkline">
+          <label class="chk"><input type="checkbox" id="age55"> Age 55+ (HSA $1,000 catch-up)</label>
+        </div>
+        <p class="hint">Household size counts everyone on your tax return whom you claim as a dependent (and your spouse). ACA MAGI is household MAGI. FPL tables differ for Alaska and Hawaii.</p>
+      </div>
+
+      <div class="card">
+        <h3>Income → ACA MAGI</h3>
+        <div class="field">
+          <label for="agi">Estimated AGI <span class="dim">(Form 1040 line 11a, before the extra deferrals below)</span></label>
+          <div class="money"><span>$</span><input id="agi" type="number" min="0" step="1000" value="70000" inputmode="numeric"></div>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="taxExempt">Tax-exempt interest <span class="dim">(line 2a)</span></label>
+            <div class="money"><span>$</span><input id="taxExempt" type="number" min="0" step="500" value="0" inputmode="numeric"></div>
+          </div>
+          <div class="field">
+            <label for="ssNontax">Nontaxable Social Security <span class="dim">(6a − 6b)</span></label>
+            <div class="money"><span>$</span><input id="ssNontax" type="number" min="0" step="500" value="0" inputmode="numeric"></div>
+          </div>
+        </div>
+        <div class="field">
+          <label for="foreignExcl">Foreign earned income + housing exclusion <span class="dim">(Form 2555 lines 45 &amp; 50)</span></label>
+          <div class="money"><span>$</span><input id="foreignExcl" type="number" min="0" step="1000" value="0" inputmode="numeric"></div>
+        </div>
+        <div class="field">
+          <label for="benchmark">Annual benchmark Silver premium <span class="dim">(second-lowest-cost Silver for your household, before credits)</span></label>
+          <div class="money"><span>$</span><input id="benchmark" type="number" min="0" step="100" value="8250" inputmode="numeric"></div>
+        </div>
+        <p class="hint">U.S. average 2026 benchmark Silver for a 40-year-old: $625/month = $7,500/year (KFF); 2027 prices rose about 10% in the typical county. Replace with your Marketplace quote for accuracy.</p>
+      </div>
+
+      <div class="card">
+        <h3>Pre-tax contribution simulator</h3>
+        <div class="row2">
+          <div class="field">
+            <label for="already401k">Already deferred to 401(k)/403(b)/457(b) this year</label>
+            <div class="money"><span>$</span><input id="already401k" type="number" min="0" step="500" value="0" inputmode="numeric"></div>
+          </div>
+          <div class="field">
+            <label for="extra401k">Extra deferral to add <span class="dim">(simulation)</span></label>
+            <div class="money"><span>$</span><input id="extra401k" type="number" min="0" step="100" value="0" inputmode="numeric"></div>
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="alreadyHsa">Already contributed to HSA this year</label>
+            <div class="money"><span>$</span><input id="alreadyHsa" type="number" min="0" step="100" value="0" inputmode="numeric"></div>
+          </div>
+          <div class="field">
+            <label for="extraHsa">Extra HSA contribution to add <span class="dim">(simulation)</span></label>
+            <div class="money"><span>$</span><input id="extraHsa" type="number" min="0" step="100" value="0" inputmode="numeric"></div>
+          </div>
+        </div>
+        <p class="hint">Both are pre-tax payroll/above-the-line contributions: they cut AGI dollar-for-dollar and are <strong>not</strong> added back to ACA MAGI. Roth contributions do <strong>not</strong> lower MAGI. The calculator caps them at the 2026/2027 IRS limits for your age and HSA coverage.</p>
+      </div>
+
+      <div class="card">
+        <h3>Quick examples</h3>
+        <div class="presets">
+          <button class="btn small preset" id="presetA" type="button">Single · $70,000 · over cliff</button>
+          <button class="btn small preset" id="presetB" type="button">Family of 4 · $140,000 · over cliff</button>
+          <button class="btn small preset" id="presetC" type="button">Single · $58,000 · inside cliff</button>
+        </div>
+        <h3 class="mt">What the 400% cliff means</h3>
+        <p class="hint">Above 400% of the Federal Poverty Level the premium tax credit is <strong>$0</strong> — not a smaller credit. A household $1 over the line loses the whole credit and, starting with tax year 2026, repays every dollar of advance credit (OBBBA repealed the repayment caps). A year-end pre-tax contribution is the simplest way to pull ACA MAGI back under the line.</p>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="resetBtn" class="btn ghost" type="button">Reset example</button>
+      <span class="dim small">Runs entirely in your browser · calculations update as you type</span>
+    </div>
+  </section>
+
+  <section id="results" class="results" aria-live="polite">
+    <div id="verdict" class="verdict">
+      <p id="verdictBig" class="verdict-big">—</p>
+      <p id="verdictSub" class="verdict-sub">—</p>
+    </div>
+
+    <div id="statGrid" class="stats"></div>
+    <div id="escapeBox" class="escapebox"></div>
+
+    <div class="card">
+      <div class="card-head">
+        <h3>Before vs. after — and at the 400% FPL line</h3>
+        <div class="btns">
+          <button id="copyBtn" class="btn small" type="button">Copy summary</button>
+          <button id="linkBtn" class="btn small" type="button">Copy share link</button>
+          <button id="pngBtn" class="btn small primary" type="button">Download PNG card</button>
+          <span id="copyMsg" class="copymsg" aria-live="polite"></span>
+        </div>
+      </div>
+      <div class="tablewrap">
+        <table id="compareTable" class="tbl">
+          <thead><tr><th>Line</th><th>Now (no extra)</th><th>With your extra contributions</th><th>At 400% FPL line</th></tr></thead>
+          <tbody id="compareBody"></tbody>
+        </table>
+      </div>
+      <p class="footnote">Annual amounts for the benchmark (second-lowest-cost Silver) plan. Actual marketplace prices, plan choice, CSR and state rules vary. Not tax or insurance advice.</p>
+    </div>
+
+    <div class="card">
+      <h3>Your ACA MAGI &amp; pre-tax room line by line</h3>
+      <div class="tablewrap">
+        <table id="detailTable" class="tbl detail">
+          <thead><tr><th>Line</th><th>Amount</th></tr></thead>
+          <tbody id="detailBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>What moves the needle</h3>
+      <div id="why" class="why"></div>
+      <div class="callout" id="callout"></div>
+    </div>
+  </section>
+
+  <section id="rules" class="rules card">
+    <h2>2026–2027 rules used in this calculator</h2>
+    <div class="tablewrap">
+      <table class="tbl">
+        <thead><tr><th>Item</th><th>2026 coverage</th><th>2027 coverage</th><th>Authority</th></tr></thead>
+        <tbody>
+          <tr><td>Poverty guidelines used</td><td>2025 HHS guidelines (90 FR 5917)</td><td>2026 HHS guidelines (91 FR 1797)</td><td>26 CFR 1.36B-1(h)</td></tr>
+          <tr><td>100% FPL — 1 person · 4 persons (48 states + DC)</td><td>$15,650 · $32,150</td><td>$15,960 · $33,000</td><td>HHS poverty guidelines</td></tr>
+          <tr><td>400% FPL cliff — 1 person / couple / family of 4 (48 states + DC)</td><td>$62,600 / $84,600 / $128,600</td><td>$63,840 / $86,560 / $132,000</td><td>IRC §36B(c)(1)(A); 26 CFR 1.36B-1(h)</td></tr>
+          <tr><td>400% FPL cliff — 1 person in Alaska / Hawaii</td><td>$78,200 / $71,960</td><td>$79,800 / $73,440</td><td>HHS poverty guidelines</td></tr>
+          <tr><td>Applicable percentage table</td><td>2.10% (under 133% FPL) → 9.96% (300–400% FPL)</td><td>2.15% (under 133%) → 10.22% (300–400%)</td><td>Rev. Proc. 2025-25; Rev. Proc. 2026-26</td></tr>
+          <tr><td>Enhanced subsidies / 400% cliff</td><td colspan="2">ARPA/IRA enhancements expired Dec 31, 2025 → the 400% FPL cliff is back; credit is $0 above it</td><td>P.L. 117-2 as amended; CRS R44425 (Feb 19, 2026)</td></tr>
+          <tr><td>Repayment of excess advance credit</td><td colspan="2">No repayment cap from tax year 2026 — full clawback</td><td>OBBBA (P.L. 119-21) repealing §36B(f)(2)(B); IRS FS-2025-10 Q31</td></tr>
+          <tr><td>401(k)/403(b)/457(b) elective deferral — under 50 / 50+ / 60–63</td><td>$24,500 / $32,500 / $35,750</td><td>$25,500 / $34,000 / $37,250</td><td>IRS 2026 &amp; 2027 cost-of-living limits (§402(g), §414(v))</td></tr>
+          <tr><td>HSA annual limit — self-only / family (+ age 55 catch-up $1,000)</td><td>$4,400 / $8,750</td><td>$4,500 / $9,000</td><td>IRC §223; IRS 2026 &amp; 2027 limits</td></tr>
+          <tr><td>Employer-coverage affordability threshold</td><td>9.96%</td><td>10.22%</td><td>Rev. Proc. 2025-25; 2026-26</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="how" class="how card">
+    <h2>How the calculator works</h2>
+    <ol class="steps">
+      <li><strong>ACA MAGI.</strong> Start with your AGI (Form 1040 line 11a) and add tax-exempt interest (line 2a), the nontaxable part of Social Security (line 6a minus 6b, including tier 1 railroad retirement), and Form 2555 lines 45 and 50 (foreign earned income exclusion plus housing exclusion or deduction). That is Form 8962 line 2a — the “household income” used for premium tax credits.</li>
+      <li><strong>% of Federal Poverty Level.</strong> Divide household ACA MAGI by the HHS poverty guideline for your household size and state. For a coverage year, the guideline that counts is the one published on the first day of open enrollment — 2026 coverage uses the 2025 guidelines, 2027 coverage uses the 2026 guidelines.</li>
+      <li><strong>400% cliff.</strong> At or below 400% FPL (≤ 4 × the guideline) you are inside the cliff; one dollar over and the premium tax credit is $0. At exactly 400% FPL you still qualify.</li>
+      <li><strong>Premium tax credit.</strong> Credit = benchmark Silver premium − (ACA MAGI × applicable percentage). The applicable percentage comes from the §36B table for your coverage year and is interpolated inside each FPL band; from 300% to 400% it is flat at 9.96% (2026) or 10.22% (2027). If the expected contribution exceeds the benchmark premium, the credit is $0.</li>
+      <li><strong>Escape plan.</strong> Pre-tax 401(k)/403(b)/457(b) deferrals and HSA contributions reduce AGI dollar-for-dollar and are not added back to ACA MAGI. The calculator shows the reduction needed to land on the 400% FPL line, splits it between your remaining 401(k) and HSA room, and shows the credit restored.</li>
+    </ol>
+    <h3>Assumptions &amp; limits</h3>
+    <ul class="limits">
+      <li>Premium tax credit eligibility is simplified: it assumes you are otherwise eligible (not eligible for affordable employer coverage, Medicaid or Medicare; lawful presence under the 2027 rules), and files a federal return. OBBBA §71301 narrows immigration eligibility for 2027 coverage and §71302 removes the lawfully present immigrant exception below 100% FPL for 2026+.</li>
+      <li>The “benchmark premium” is the annual cost of the second-lowest-cost Silver plan for your household before credits. Use your Marketplace quote or KFF averages; subsidies also depend on the age curve and county.</li>
+      <li>Does not model state premium tax credits, cost-sharing reductions, the 138% FPL Medicaid crossover (it flags below-138% FPL only), the employer-affordability percentage, or the 60–63 Roth catch-up wage rule ($150K / $155K thresholds).</li>
+      <li>401(k) and HSA limits are the IRS 2026 and 2027 limits. An HSA requires HDHP coverage; the limit shown is for the whole year of that coverage. Catch-up contributions require being 50+ (401(k)) or 55+ (HSA) at year-end.</li>
+      <li>This is an educational estimate, not tax, legal or insurance advice. Confirm with a CPA, tax preparer or licensed Marketplace navigator before acting.</li>
+    </ul>
+  </section>
+
+  <section id="faq" class="faq card">
+    <h2>Frequently asked questions</h2>
+    <details open>
+      <summary>Is there still a 400% FPL ACA subsidy cliff in 2026 and 2027?</summary>
+      <p>Yes. The ARPA/IRA enhanced subsidies that removed the cliff expired on December 31, 2025, and the One Big Beautiful Bill Act did not extend them. For 2026 and 2027 coverage, a household with ACA MAGI above 400% of the Federal Poverty Level gets no premium tax credit at all. For 2027 coverage the cliff is $63,840 for one person and $132,000 for a family of four in the 48 contiguous states and DC (2026 HHS guidelines); 2026 coverage used the 2025 guidelines ($62,600 / $128,600).</p>
+    </details>
+    <details>
+      <summary>What income is included in ACA MAGI?</summary>
+      <p>Form 8962 line 2a: AGI (Form 1040 line 11a) plus tax-exempt interest (line 2a), the nontaxable part of Social Security (line 6a minus 6b, including tier 1 railroad retirement benefits), and the foreign earned income exclusion and housing exclusion/deduction from Form 2555 lines 45 and 50. SSI is not included.</p>
+    </details>
+    <details>
+      <summary>Which Federal Poverty Level does my coverage year use?</summary>
+      <p>Under 26 CFR 1.36B-1(h), premium tax credit eligibility for a coverage year uses the poverty guidelines most recently published on the first day of the annual open enrollment period. 2026 coverage uses the 2025 guidelines; 2027 coverage uses the 2026 guidelines. Alaska and Hawaii have separate (higher) tables.</p>
+    </details>
+    <details>
+      <summary>How much extra 401(k) or HSA contribution do I need to get under the cliff?</summary>
+      <p>Pre-tax 401(k)/403(b)/457(b) deferrals and HSA contributions lower AGI dollar-for-dollar and are not added back to ACA MAGI, so you need to reduce ACA MAGI by the amount by which it exceeds 400% FPL — exactly 400% still qualifies. For 2027 the 401(k) deferral limit is $25,500 ($34,000 if 50+, $37,250 if 60–63); the HSA limit is $4,500 self-only or $9,000 family, plus $1,000 at age 55+.</p>
+    </details>
+    <details>
+      <summary>What happens if I get an advance premium tax credit and my income ends up over 400% FPL?</summary>
+      <p>The whole premium tax credit is disallowed and you repay all advance credit paid during the year on Form 8962. Starting with tax year 2026, OBBBA repealed the §36B(f)(2)(B) repayment caps, so there is no cap limiting what you repay.</p>
+    </details>
+    <details>
+      <summary>What is the applicable percentage for 2026 and 2027?</summary>
+      <p>2026: 2.10% below 133% FPL, 3.14%–4.19% (133–150%), 4.19%–6.60% (150–200%), 6.60%–8.44% (200–250%), 8.44%–9.96% (250–300%), flat 9.96% (300–400%) — Rev. Proc. 2025-25. 2027: 2.15%, 3.23%–4.30%, 4.30%–6.78%, 6.78%–8.66%, 8.66%–10.22%, flat 10.22% (300–400%) — Rev. Proc. 2026-26.</p>
+    </details>
+    <details>
+      <summary>Does dropping below 138% FPL help?</summary>
+      <p>No. In Medicaid-expansion states, adults below 138% FPL are eligible for Medicaid and cannot receive premium tax credits. Below 100% FPL there is generally no premium tax credit. Don't defer so much that ACA MAGI falls below the floor — the calculator flags a simulated MAGI under 138% FPL.</p>
+    </details>
+    <details>
+      <summary>How much does a benchmark Silver plan cost in 2026?</summary>
+      <p>KFF's 2026 national average benchmark (second-lowest-cost Silver) premium for a 40-year-old is $625 a month (about $7,500 a year) before tax credits; 2027 prices rose about 10% in the typical county. Older adults pay substantially more, and families pay per person — enter your own Marketplace quote for an accurate estimate.</p>
+    </details>
+  </section>
+
+  <section id="sources" class="sources card">
+    <h2>Sources</h2>
+    <ul>
+      <li>IRS Form 8962 instructions (2025/2026) — line 2a modified AGI = AGI + tax-exempt interest + nontaxable Social Security + Form 2555 lines 45 &amp; 50. <span class="dim">irs.gov/instructions/i8962</span></li>
+      <li>IRS FS-2025-10 (Dec. 23, 2025) Q7, Q8, Q31 — 400% FPL eligibility restored for 2026, household income definition, no repayment cap after 2025.</li>
+      <li>HHS “Annual Update of the HHS Poverty Guidelines” — 2026 guidelines, 91 FR 1797 (Jan. 15, 2026); 2025 guidelines, 90 FR 5917 (Jan. 17, 2025).</li>
+      <li>Rev. Proc. 2025-25 — 2026 applicable percentage table (2.10%–9.96%) and required contribution percentage 9.96%.</li>
+      <li>Rev. Proc. 2026-26 — 2027 applicable percentage table (2.15%–10.22%) and required contribution percentage 10.22%.</li>
+      <li>26 CFR 1.36B-1(h) — poverty guidelines used for a coverage year; CRS Report R44425 (updated Feb. 19, 2026) — eligibility for tax year 2026, phaseout resumed Jan. 1, 2026.</li>
+      <li>OBBBA (P.L. 119-21) — §71301 immigration eligibility for 2027 coverage; §71302 below-100%-FPL exception; repeal of §36B(f)(2)(B) repayment caps.</li>
+      <li>IRS 2026 and 2027 cost-of-living limits — 401(k)/403(b)/457(b) elective deferral $24,500 → $25,500 (catch-up $8,000 → $8,500; age 60–63 $11,250 → $11,750); HSA $4,400/$8,750 → $4,500/$9,000, age-55 catch-up $1,000.</li>
+      <li>KFF State Health Facts — Marketplace average benchmark premiums, 2026 ($625/month, age 40, U.S. average).</li>
+    </ul>
+    <p class="disclaimer">This tool provides general information and estimates for educational purposes only. It is not tax, legal or insurance advice. Premium tax credit eligibility is fact-specific — confirm with a qualified tax professional or Marketplace navigator before acting.</p>
+  </section>
+
+  <section class="more" aria-labelledby="moreTitle">
+    <h2 id="moreTitle">More free US tax &amp; ACA calculators</h2>
+    <div class="moregrid">
+      <a href="https://looda0608-art.github.io/cliffmap/">📉 CliffMap — every 2026 federal tax cliff</a>
+      <a href="https://looda0608-art.github.io/salt-bunching/">🇺🇸 SALT + Charitable Bunching 2-Year Optimizer</a>
+      <a href="https://looda0608-art.github.io/qbi-bonus-depreciation/">↘ QBI × 100% Bonus Depreciation — Dec vs Jan Equipment Purchase</a>
+      <a href="https://looda0608-art.github.io/529-sgo-checker/">🚦 §25F Scholarship Tax Credit + 529 K-12 Checker</a>
+      <a href="https://looda0608-art.github.io/plancliff/">🏥 PlanCliff — health insurance cost curve</a>
+    </div>
+  </section>
+
+</main>
+
+    <!-- kmong-cta:start -->
+    <aside class="kmc" aria-label="크몽 실무 대행 안내">
+      <div class="kmc-in">
+        <span class="kmc-tag">Kmong · spreadsheet &amp; automation</span>
+        <p class="kmc-t">Want this as a spreadsheet, or a calculator of your own?</p>
+        <p class="kmc-d">Excel &amp; Google Sheets automation · from ₩15,000 · revisions included</p>
+      </div>
+      <div class="kmc-act">
+        <a class="kmc-btn" href="https://kmong.com/gig/916498" target="_blank" rel="noopener noreferrer">View on Kmong <span aria-hidden="true">→</span></a>
+        <a class="kmc-lnk" href="https://kmong.com/@%EC%83%9D%ED%99%9C%EC%9E%90%EB%8F%99%ED%99%94%EB%85%B8%ED%8A%B8" target="_blank" rel="noopener noreferrer">All services</a>
+      </div>
+    </aside>
+    <style>
+    .kmc{max-width:1080px;margin:26px auto 10px;padding:18px 20px;box-sizing:border-box;display:flex;gap:14px 18px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#111c2e;border:1px solid #22304a;border-radius:16px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Malgun Gothic",sans-serif;text-align:left}
+    .kmc-in{flex:1 1 300px;min-width:0;text-align:left}
+    .kmc-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.02em;color:#7dd3fc;background:rgba(125,211,252,.12);border-radius:999px;padding:3px 9px;margin-bottom:8px}
+    .kmc-t{margin:0 0 5px;font-size:15px;font-weight:700;line-height:1.45;color:#f1f5f9;letter-spacing:-.01em;text-align:left}
+    .kmc-d{margin:0;font-size:12.8px;line-height:1.6;color:#94a3b8;text-align:left}
+    .kmc-act{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+    .kmc-btn{display:inline-block;background:#f8fafc;color:#0b1220;text-decoration:none;font-size:13.5px;font-weight:700;padding:11px 16px;border-radius:10px;white-space:nowrap;transition:opacity .15s}
+    .kmc-btn:hover{opacity:.85}
+    .kmc-lnk{font-size:12.5px;color:#94a3b8;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+  
+    @media (max-width:560px){.kmc{padding:16px;margin:22px auto 8px}.kmc-t{font-size:14.2px}.kmc-act{width:100%}.kmc-btn{flex:1 1 auto;text-align:center}}
+    </style>
+    <!-- kmong-cta:end -->
+<footer class="site">
+  <div class="wrap">
+    <p>ACA MAGI Calculator &amp; 400% FPL Subsidy Cliff Checker · 2026–2027 rules · No sign-up, no data sent.</p>
+    <p><a href="https://looda0608-art.github.io/">All web tools</a> · <a href="https://looda0608-art.github.io/about.html">About</a> · <a href="https://looda0608-art.github.io/privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="engine.js?v=20261216191217"></script>
+<script src="app.js?v=20261216191217"></script>
+</body>
+</html>
