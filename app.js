@@ -375,7 +375,7 @@
     ctx.fillText('2026–2027: enhanced subsidies expired; 400% FPL cliff is back; OBBBA §71101 repealed the repayment caps from 2026 (full clawback).', 56, 566);
     ctx.fillText('Estimate only — not tax or insurance advice. FPL: 2025 guidelines for 2026 coverage, 2026 guidelines for 2027 coverage.', 56, 598);
     ctx.fillStyle = '#60a5fa'; ctx.font = '700 19px Arial, sans-serif';
-    ctx.fillText('looda0608-art.github.io/aca-magi-cliff/', 56, 644);
+    ctx.fillText('loodatools.com/aca-magi-cliff/', 56, 644);
     return cv;
   }
 
