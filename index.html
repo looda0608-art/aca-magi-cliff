@@ -153,6 +153,38 @@
   ]
 }
 </script>
+<style id="dens-css">
+.dens-answer{max-width:1080px;margin:18px auto 0;padding:14px 18px;border-left:4px solid #2563eb;border-radius:12px;background:rgba(37,99,235,.08);line-height:1.6;font-size:15.5px}
+.dens-answer p{margin:0 0 8px}
+.dens-answer p:last-child{margin-bottom:0}
+.dens-answer .dens-no{font-size:14.2px;opacity:.92}
+.dens-block{max-width:1080px;margin:26px auto 0;padding:20px 22px;box-sizing:border-box;border:1px solid rgba(127,127,127,.35);border-radius:16px;background:rgba(127,127,127,.06)}
+.dens-block h2{margin:0 0 10px;font-size:22px;line-height:1.3}
+.dens-block h3{margin:18px 0 6px;font-size:16.5px}
+.dens-block p,.dens-block li{font-size:14.8px;line-height:1.62}
+.dens-block ul{padding-left:20px;margin:6px 0 10px}
+.dens-block a{text-decoration:underline;text-underline-offset:2px}
+.dens-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0 4px}
+.dens-tbl{width:100%;border-collapse:collapse;font-size:13.8px;line-height:1.45;min-width:560px}
+.dens-tbl th,.dens-tbl td{border:1px solid rgba(127,127,127,.35);padding:7px 9px;text-align:left;vertical-align:top}
+.dens-tbl thead th{background:rgba(127,127,127,.14);font-weight:700;white-space:nowrap}
+.dens-tbl tr:nth-child(even) td{background:rgba(127,127,127,.04)}
+.dens-note{font-size:12.6px;opacity:.72;margin:4px 0 0}
+.dens-src{font-size:13.6px;line-height:1.7;margin:10px 0 0}
+.dens-src a{text-decoration:underline;text-underline-offset:2px}
+.dens-assume{max-width:1080px;margin:26px auto 0;padding:16px 20px;box-sizing:border-box;border:1px dashed rgba(127,127,127,.55);border-radius:14px;background:rgba(127,127,127,.05);font-size:13.8px;line-height:1.6}
+.dens-assume h2{font-size:16px;margin:0 0 6px}
+.dens-assume ul{margin:4px 0 0;padding-left:20px}
+.dens-assume li{margin:0 0 3px}
+.dens-more{max-width:1080px;margin:26px auto 0;padding:0 0 4px;font-size:14.8px;line-height:1.7}
+.dens-more h2{font-size:18px;margin:0 0 6px}
+.dens-more a{text-decoration:underline;text-underline-offset:2px}
+.ad-slot{margin:26px auto;clear:both;text-align:center;max-width:1080px}
+.ad-slot[hidden]{display:none}
+.ad-slot:not([hidden]){min-height:280px}
+@media(max-width:600px){.ad-slot:not([hidden]){min-height:250px}}
+@media(max-width:560px){.dens-block{padding:16px 14px}.dens-answer{padding:12px 14px}}
+</style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T49T0RE5WC"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -160,6 +192,7 @@
   gtag('js', new Date());
   gtag('config', 'G-T49T0RE5WC');
 </script>
+
 </head>
 <body>
 <header class="topbar">
@@ -188,6 +221,12 @@
       <span>✓ No sign-up · nothing leaves your browser</span>
     </div>
   </section>
+
+<section class="dens-answer" aria-label="Short answer">
+  <p><strong>Short answer.</strong> The 400% FPL cliff is back for 2026 and 2027 coverage. For <strong>2027 coverage</strong> the cliff is <strong>$63,840</strong> for one person, $86,560 for two and <strong>$132,000</strong> for a family of four (2026 HHS guidelines). At exactly 400% of FPL you still qualify; $1 over and the premium tax credit is <strong>$0</strong> &mdash; not reduced. Starting with tax year 2026 there is also no repayment cap, so every advance credit dollar comes back on Form 8962. Pre-tax 401(k)/403(b)/457(b) deferrals and HSA contributions lower ACA MAGI dollar for dollar: a single filer at $70,000 needs <strong>$6,160</strong> to land on the line, inside the $25,500 2027 deferral limit.</p>
+  <p class="dens-no"><strong>Don&rsquo;t use this calculator if</strong> you are eligible for affordable employer coverage, Medicaid or Medicare; you need state premium credits, cost-sharing reductions or the 60&ndash;63 Roth catch-up wage rule modeled; or you want a multi-year projection.</p>
+</section>
+<div class="ad-slot" data-ad-slot="top" hidden></div>
 
   <section id="calculator" class="calc" aria-labelledby="calcTitle">
     <h2 id="calcTitle">Your numbers</h2>
@@ -355,7 +394,10 @@
     </div>
   </section>
 
-  <section id="rules" class="rules card">
+  <div class="ad-slot" data-ad-slot="result" hidden></div>
+
+
+<section id="rules" class="rules card">
     <h2>2026–2027 rules used in this calculator</h2>
     <div class="tablewrap">
       <table class="tbl">
@@ -395,7 +437,40 @@
     </ul>
   </section>
 
-  <section id="faq" class="faq card">
+  <section class="dens-block" id="traps" aria-labelledby="trapsTitle">
+  <h2 id="trapsTitle">Two ways the cliff actually bites</h2>
+  <h3>1 &middot; The $1 that costs $1,726</h3>
+  <p>Single filer, 2027 coverage, $8,250 benchmark Silver premium. At ACA MAGI of $63,840 (exactly 400% FPL) the credit
+  is $8,250 &minus; 10.22% &times; $63,840 = <strong>$1,725.55</strong>. At $63,841 it is <strong>$0</strong>. One extra
+  dollar of income (or tax-exempt interest, or nontaxable Social Security) costs the whole credit.</p>
+  <h3>2 &middot; The repayment cap is gone from 2026</h3>
+  <p>Suppose the Marketplace paid $750 a month in advance premium tax credit &mdash; $9,000 over the year &mdash; and your
+  final ACA MAGI lands $1 over the cliff. OBBBA repealed &sect;36B(f)(2)(B), so you repay the <strong>entire $9,000</strong>
+  on Form 8962 when you file. Before 2026 the repayment was capped by income; for 2026 and 2027 it is not.</p>
+  <h3>2026 coverage vs 2027 coverage &mdash; the numbers that set the cliff</h3>
+  <div class="dens-scroll">
+  <table class="dens-tbl">
+    <thead><tr><th>Item</th><th>2026 coverage</th><th>2027 coverage</th></tr></thead>
+    <tbody>
+      <tr><td>400% FPL cliff &mdash; 1 person (48 states + DC)</td><td>$62,600</td><td>$63,840</td></tr>
+      <tr><td>400% FPL cliff &mdash; 2 people</td><td>$84,600</td><td>$86,560</td></tr>
+      <tr><td>400% FPL cliff &mdash; family of 4</td><td>$128,600</td><td>$132,000</td></tr>
+      <tr><td>400% FPL cliff &mdash; Alaska / Hawaii, 1 person</td><td>$78,200 / $71,960</td><td>$79,800 / $73,440</td></tr>
+      <tr><td>Applicable percentage at 300&ndash;400% FPL</td><td>9.96%</td><td>10.22%</td></tr>
+      <tr><td>401(k)/403(b)/457(b) deferral &mdash; under 50 / 50+ / 60&ndash;63</td><td>$24,500 / $32,500 / $35,750</td><td>$25,500 / $34,000 / $37,250</td></tr>
+      <tr><td>HSA &mdash; self-only / family</td><td>$4,400 / $8,750</td><td>$4,500 / $9,000</td></tr>
+      <tr><td>Repayment cap if final MAGI is over 400% FPL</td><td>None &mdash; full clawback</td><td>None &mdash; full clawback</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="dens-note">Sources: HHS poverty guidelines (2025 / 2026), Rev. Proc. 2025-25 and 2026-26, IRC &sect;36B, OBBBA (P.L. 119-21), IRS 2026&ndash;2027 cost-of-living limits. 26 CFR 1.36B-1(h) ties each coverage year to the guidelines published on the first day of open enrollment.</p>
+  <p>Watch what else moves when you cut AGI: a deduction or deferral that fixes the cliff can also change your
+  <a href="https://loodatools.com/qbi-bonus-depreciation/">QBI &sect;199A deduction</a>. To see every other 2026 cliff at
+  once, open <a href="https://loodatools.com/cliffmap/">CliffMap</a>, or compare premiums in
+  <a href="https://loodatools.com/plancliff/">PlanCliff</a>.</p>
+</section>
+
+<section id="faq" class="faq card">
     <h2>Frequently asked questions</h2>
     <details open>
       <summary>Is there still a 400% FPL ACA subsidy cliff in 2026 and 2027?</summary>
@@ -448,9 +523,22 @@
       <li>KFF State Health Facts — Marketplace average benchmark premiums, 2026 ($625/month, age 40, U.S. average).</li>
     </ul>
     <p class="disclaimer">This tool provides general information and estimates for educational purposes only. It is not tax, legal or insurance advice. Premium tax credit eligibility is fact-specific — confirm with a qualified tax professional or Marketplace navigator before acting.</p>
+  
+<p class="dens-src"><strong>Official sources:</strong> <a href="https://www.irs.gov/instructions/i8962" target="_blank" rel="noopener nofollow">IRS Form 8962 instructions</a> · <a href="https://www.irs.gov/pub/irs-pdf/f8962.pdf" target="_blank" rel="noopener nofollow">Form 8962 (PDF)</a> · <a href="https://www.irs.gov/pub/irs-pdf/p974.pdf" target="_blank" rel="noopener nofollow">IRS Publication 974</a> · <a href="https://www.irs.gov/pub/irs-drop/rp-25-25.pdf" target="_blank" rel="noopener nofollow">Rev. Proc. 2025-25</a> · <a href="https://www.irs.gov/pub/irs-drop/rp-26-26.pdf" target="_blank" rel="noopener nofollow">Rev. Proc. 2026-26</a> · <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener nofollow">HHS poverty guidelines</a> · <a href="https://www.law.cornell.edu/cfr/text/26/1.36B-1" target="_blank" rel="noopener nofollow">26 CFR 1.36B-1</a> · <a href="https://www.law.cornell.edu/uscode/text/26/36B" target="_blank" rel="noopener nofollow">IRC &sect;36B</a> · <a href="https://crsreports.congress.gov/product/pdf/R/R44425" target="_blank" rel="noopener nofollow">CRS R44425</a></p>
   </section>
 
-  <section class="more" aria-labelledby="moreTitle">
+  <div class="dens-assume">
+  <h2>Assumptions &amp; limitations</h2>
+  <ul>
+    <li><strong>Coverage year:</strong> 2026 or 2027, using the HHS poverty guidelines and Rev. Proc. applicable-percentage table that govern that year (2026 FPL = 2025 guidelines; 2027 FPL = 2026 guidelines).</li>
+    <li><strong>Premium tax credit:</strong> credit = benchmark Silver premium &minus; (ACA MAGI &times; applicable percentage); eligibility for other coverage (employer offer, Medicaid, Medicare) is assumed away.</li>
+    <li><strong>ACA MAGI</strong> = AGI (Form 1040 line 11a) + tax-exempt interest + nontaxable Social Security + Form 2555 lines 45 and 50.</li>
+    <li><strong>State taxes, state premium credits, cost-sharing reductions</strong> and the 60&ndash;63 Roth catch-up wage rule are not modeled.</li>
+    <li>Contributions are capped at the IRS 2026 / 2027 limits for your age and HSA coverage. Educational estimate, not tax or insurance advice.</li>
+  </ul>
+</div>
+
+<section class="more" aria-labelledby="moreTitle">
     <h2 id="moreTitle">More free US tax &amp; ACA calculators</h2>
     <div class="moregrid">
       <a href="https://loodatools.com/cliffmap/">📉 CliffMap — every 2026 federal tax cliff</a>
