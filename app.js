@@ -71,7 +71,7 @@
   }
 
   function fromQuery() {
-    var q = new URLSearchParams(location.search);
+    var q = new URLSearchParams((location.hash || '').replace(/^#/, '') || location.search);
     var o = E.defaults();
     if (!q.get('y')) return o;
     function n(k, d) { var v = q.get(k); return v === null || v === '' ? d : Number(v); }
@@ -86,7 +86,7 @@
   }
 
   function syncUrl(o) {
-    try { history.replaceState(null, '', location.pathname + '?' + toQuery(o)); } catch (e) { /* ignore */ }
+    try { history.replaceState(null, '', location.pathname + '#' + toQuery(o)); } catch (e) { /* ignore */ }
   }
 
   /* ----------------------------------------------------------- render */

@@ -689,6 +689,24 @@ document.addEventListener('DOMContentLoaded',apply);window.addEventListener('loa
   </section>
 
 </main>
+<!-- looda:basis -->
+<details class="basis">
+  <summary><span>Method, basis date and change log</span><span class="b-sub">Plan year 2026–2027 · basis 2026-12-18</span></summary>
+  <div class="basis-b">
+<p><span class="b-k">What it uses</span>ACA MAGI per the Form 8962 instructions, line 2a: AGI plus tax-exempt interest, nontaxable Social Security and the Form 2555 foreign-earned-income exclusion and housing deduction. The 400% FPL eligibility line is restored for 2026 (IRS FS-2025-10, Q7–Q8), and the repayment cap no longer applies after 2025 (Q31). Poverty guidelines are the HHS annual update.</p>
+<p><span class="b-k">Core formulas</span>The cliff is a step, not a slope: one dollar over 400% of FPL removes the whole premium tax credit rather than tapering it.</p>
+<span class="b-f">ACA MAGI = AGI + tax-exempt interest + nontaxable SS + Form 2555 exclusion
+400% FPL = 4 × the HHS guideline for your household size and region
+Headroom = 400% FPL − ACA MAGI   (negative = over the cliff)
+PTC ≈ benchmark silver premium − expected contribution (a % of MAGI by income band)</span>
+<p><span class="b-k">Worked example</span>Page defaults — 2027, household of 1, 48 contiguous states, $70,000 AGI — put MAGI at $70,000, which is 438.6% of FPL: 100% FPL is $15,960, the cliff sits at $63,840, and the household is $6,160 over, so the premium tax credit is $0.</p>
+<p><span class="b-k">Official sources</span><a href="https://www.irs.gov/instructions/i8962" target="_blank" rel="noopener nofollow">IRS Form 8962 instructions</a> · <a href="https://www.irs.gov/pub/irs-drop/rp-25-25.pdf" target="_blank" rel="noopener nofollow">Rev. Proc. 2025-25</a> · <a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" target="_blank" rel="noopener nofollow">HHS poverty guidelines</a> · <a href="https://www.law.cornell.edu/uscode/text/26/36B" target="_blank" rel="noopener nofollow">IRC §36B</a></p>
+<ul class="b-hist"><li><time datetime="2026-12-18">2026-12-18</time>Method and change-log block added; MAGI handoff to the Roth/IRMAA tool added</li><li><time datetime="2026-12-17">2026-12-17</time>"About this tool" block and 2027 plan-year switch added</li><li><time datetime="2026-12-16">2026-12-16</time>Calculator published</li></ul>
+  </div>
+</details>
+<!-- /looda:basis -->
+
+
 
 <!-- eat:start -->
 <aside class="eat" aria-label="About this tool">
@@ -697,6 +715,11 @@ document.addEventListener('DOMContentLoaded',apply);window.addEventListener('loa
 </aside>
 <style>.eat{max-width:1080px;margin:16px auto 6px;padding:13px 18px;box-sizing:border-box;display:flex;flex-direction:column;gap:5px;align-items:center;justify-content:center;background:rgba(127,127,127,.07);border:1px solid rgba(127,127,127,.32);border-radius:14px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Malgun Gothic",sans-serif;color:inherit;text-align:center;line-height:1.55}.eat-row{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;justify-content:center;margin:0;font-size:12.3px}.eat-row b{font-weight:700;opacity:.68;margin-right:4px}.eat-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.02em;padding:2px 9px;border-radius:999px;background:rgba(127,127,127,.2);color:inherit;opacity:.9}.eat-row time{font-variant-numeric:tabular-nums}.eat-row a{color:inherit;text-decoration:underline;text-underline-offset:2px}.eat-note{margin:0;font-size:11.6px;line-height:1.55;opacity:.72;max-width:860px}@media (max-width:560px){.eat{padding:12px 14px}.eat-row{gap:2px 12px;font-size:11.8px}.eat-note{font-size:11.2px}}</style>
 <!-- eat:end -->
+
+
+<!-- looda:recent -->
+<div class="lrec" id="looda-recent" data-looda-recent hidden></div>
+<!-- /looda:recent -->
 
 <footer class="site">
   <div class="wrap">
@@ -707,5 +730,9 @@ document.addEventListener('DOMContentLoaded',apply);window.addEventListener('loa
 
 <script src="engine.js?v=20261216191531"></script>
 <script src="app.js?v=20261216191531"></script>
+<!-- looda:cfg -->
+<script>window.LOODA_PAGE={"key":"aca-magi-cliff","name":"ACA MAGI 절벽 계산기","name_en":"ACA MAGI cliff","group":"미국 건보·은퇴·절벽","next":{"href":"/roth-irmaa-optimizer/","anchor":"#results .stats","label":"이 MAGI로 Roth 전환·IRMAA 한도 보기","label_en":"See Roth conversion & IRMAA limits at this MAGI","map":"agi>agi"}};</script>
+<script src="/assets/looda-ux.js?v=20261218" defer></script>
+<!-- /looda:cfg -->
 </body>
 </html>
